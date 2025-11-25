@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-11-24 16:04:31.368328",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "select_plan_name",
+  "activity_names",
+  "duration",
+  "start_date",
+  "plan_price",
+  "trainer_included",
+  "premium_offers",
+  "membership_status",
+  "expire_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "select_plan_name",
+   "fieldtype": "Select",
+   "label": "Select Plan Name",
+   "options": "\nGold Membership (Best for all-access)\nSilver Membership (Limited access)\nPlatinum Access (VIP with personal training)\nBronze Starter (Basic gym access only VIP )"
+  },
+  {
+   "fieldname": "activity_names",
+   "fieldtype": "Select",
+   "label": "Activity Names",
+   "options": "\nYoga Studio Pass\nCrossFit Unlimited\nZumba Mornings\nCardio Only\nWeightlifting Pro"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Select",
+   "label": "Duration",
+   "options": "\nMonthly Basic\nQuarterly Pro (3 Months)\nHalf-Year Saver (6 Months)\nAnnual Elite (1 Year)"
+  },
+  {
+   "fieldname": "plan_price",
+   "fieldtype": "Currency",
+   "label": "Plan Price"
+  },
+  {
+   "default": "0",
+   "fieldname": "trainer_included",
+   "fieldtype": "Check",
+   "label": "Trainer Included"
+  },
+  {
+   "fieldname": "premium_offers",
+   "fieldtype": "Select",
+   "label": "Premium Offers",
+   "options": "\nStudent Discount Plan\nCouple Goal Plan (2 people)\nEarly Bird Special (Morning hours only)\nWeekend Warrior (Sat/Sun access only)\nOne Day Pass (Trial)"
+  },
+  {
+   "fieldname": "membership_status",
+   "fieldtype": "Select",
+   "label": "Membership Status",
+   "options": "\nActive\nExpired\nCancelled"
+  },
+  {
+   "fieldname": "expire_date",
+   "fieldtype": "Date",
+   "label": "Expire Date"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-24 16:53:22.405565",
+ "modified_by": "Administrator",
+ "module": "Fitness Membership",
+ "name": "Member Ship Plan",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -161,6 +161,12 @@ app_license = "mit"
 # 	],
 # }
 
+scheduler_events = {
+    "daily": [
+        "fitness_custom.fitness_custom.doctype.member_user.member_user.auto_expire_memberships"
+    ]
+}
+
 # Testing
 # -------
 

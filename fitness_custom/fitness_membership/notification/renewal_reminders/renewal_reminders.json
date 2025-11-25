@@ -1,0 +1,36 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition_type": "Filters",
+ "creation": "2025-11-24 17:00:22.868131",
+ "date_changed": "expire_date",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Member Ship Plan",
+ "enabled": 1,
+ "event": "Days Before",
+ "filters": "[[\"Member Ship Plan\",\"expire_date\",\"Between\",[\"2025-10-29\",\"2025-10-31\"],false]]",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Action Required: Your Gym Membership Expires in 7 Days!</p>\n",
+ "message_type": "Markdown",
+ "minutes_offset": 0,
+ "modified": "2025-11-24 23:37:46.300690",
+ "modified_by": "Administrator",
+ "module": "Fitness Membership",
+ "name": "Renewal reminders",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "owner"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 1,
+ "sender": "Mohankrishna3779",
+ "sender_email": "mohankrishna3779@gmail.com",
+ "set_property_after_alert": "",
+ "subject": "{{ doc.name }} Membership Expiry Reminder (7 Days)"
+}
