@@ -1,55 +1,47 @@
-# Byte-compiled / optimized / DLL files
+
 __pycache__/
-*.py[cod]
-*$py.class
+
 *.pyc
-*.py~
 
-# Distribution / packaging
-.Python
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-tags
-MANIFEST
+*.pyo
 
-# Environments
+*.pyd
+
 .env
-.venv
+
 env/
+
 venv/
-ENV/
-env.bak/
-venv.bak/
 
-# Dependency directories
+.venv/
+
+sites/
+
+*.sql
+
+*.sqlite3
+
+private/
+
+public/files/
+
 node_modules/
-jspm_packages/
 
-# IDEs and editors
+dist/
+
+build/
+
+*.log
+
 .vscode/
-.vs/
+
 .idea/
-.kdev4/
-*.kdev4
-*.DS_Store
+
 *.swp
-*.comp.js
-.wnf-lang-status
-*debug.log
 
-# Helix Editor
-.helix/
+.DS_Store
 
-# Aider AI Chat
-.aider*
+assets/
+
+webpack-stats.json
+
